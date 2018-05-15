@@ -2,7 +2,7 @@ iset360 is a project that uses open-source software to simulate camera arrays fo
 
 iset360 uses code that is available in two other Github repositories:
 
-* iset3d includes PBRT code that has been augmented to calculate the irradiance at the sensor as light travels from the 3D scene, through the lens, and onto the sensor surface. We augmented the PBRT code to return multispectral images, model lens diffraction and simulate light fields. To promote platform in dependent sharing, the augmented PBRT code is compiled into a machine-independent Docker container.(see https://github.com/ISET/iset3d/wiki)
+* iset3d includes PBRT code that has been augmented to calculate the irradiance at the sensor as light travels from the 3D scene, through the lens, and onto the sensor surface. We augmented the PBRT code to return multispectral images, model lens diffraction and simulate light fields. To promote platform independent sharing, the augmented PBRT code is compiled into a machine-independent Docker container.(see https://github.com/ISET/iset3d/wiki)
 
 * isetcam includes code that converts the sensor irradiance into the expected image (rgb) data. The Matlab code in isetcam models the geometric, colorimetric, and electrical properties of the pixels and sensor.(see https://github.com/ISET/isetcam/wiki)
 
